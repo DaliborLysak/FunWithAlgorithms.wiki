@@ -1,1 +1,12 @@
 # Trying interesting aspects of algorithms and maths functions.
+
+## Ackermann 
+https://en.wikipedia.org/wiki/Ackermann_function
+
+A(4, 1) - Stack overflow
+
+## Fibonacci number
+
+https://en.wikipedia.org/wiki/Fibonacci_number
+
+Comparing recursion and tail recursion.
