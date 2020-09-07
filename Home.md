@@ -15,3 +15,6 @@ https://en.wikipedia.org/wiki/Insertion_sort
 
 ## Selection Sort
 https://en.wikipedia.org/wiki/Selection_sort
+
+## Bubble sort
+https://en.wikipedia.org/wiki/Bubble_sort
