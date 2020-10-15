@@ -21,3 +21,6 @@ https://en.wikipedia.org/wiki/Bubble_sort
 
 ## Merge Sort
 https://en.wikipedia.org/wiki/Merge_sort
+
+## Quick Sort
+https://en.wikipedia.org/wiki/Quicksort
