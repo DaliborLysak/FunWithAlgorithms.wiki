@@ -10,6 +10,9 @@ https://en.wikipedia.org/wiki/Fibonacci_number
 
 Comparing recursion and tail recursion.
 
+## Farey sequence
+https://en.wikipedia.org/wiki/Farey_sequence
+
 ## Insertion sort
 https://en.wikipedia.org/wiki/Insertion_sort
 
